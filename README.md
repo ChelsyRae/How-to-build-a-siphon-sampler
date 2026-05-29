@@ -7,7 +7,8 @@ These samplers were originally designed to collect suspended sediment on floodpl
 
 All materials in this repository are provided openly to support reproducible research. For inquiries, please open an issue in this repository or email at crsalas2@illinois.edu
 
-Please cite as: Salas, C.R., & Rhoads, B.L., (2026). How-to-build-a-siphon-sampler. GitHub Repository.https://github.com/chelsyrae/How-to-build-a-siphon-sampler
+
+This modified vertical siphon sampler was designed by Bruce L. Rhoads and is based on the original ICWR‑SS (1961) sampler. Please cite as: Salas, C.R., & Rhoads, B.L., (2026). How-to-build-a-siphon-sampler. GitHub Repository.https://github.com/chelsyrae/How-to-build-a-siphon-sampler
 
 References 
 1. Inter-Agency Committee on Water Resources, Subcommittee on Sedimentation (ICWR-SS)., (1961). A Study of Methods Used in Measurement and Analysis of Sediment Loads in Streams: The Single-Stage Sampler for Suspended Sediment (Report No. 13)
