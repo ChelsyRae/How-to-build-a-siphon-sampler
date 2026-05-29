@@ -1,5 +1,5 @@
 # How-to-build-a-siphon-sampler
-Instructions on how to build a vertical single-stage sampler. Designed for floodplain suspended sediment sampling across different spatial and temporal scales while avoiding dangerous floodwaters. We hope others find this adaptable to their studies involving water and suspended materials.
+Instructions on how to build a vertical single-stage siphon sampler. Designed for floodplain suspended sediment sampling across different spatial and temporal scales while avoiding dangerous floodwaters. We hope others find this adaptable to their studies involving water and suspended materials.
 
 This repository provides step‑by‑step instructions for building vertical single‑stage samplers adapted from ICWR-SS (1961). A vertical single‑stage sampler uses hydrodynamic pressure and paired intake/exhaust tubes to collect a non‑isokinetic suspended sediment sample automatically at a predetermined stage on the rising limb of a flood hydrograph.
 
